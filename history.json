@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1796253531694,
-  "generatedAtIso": "2026-12-02T23:18:29.533505+00:00",
+  "generatedAt": 1796351411689,
+  "generatedAtIso": "2026-12-04T02:29:49.967190+00:00",
   "schema": 1,
   "stocks": {
     "ALGM": {
@@ -58,13 +58,13 @@
       "yearLow": 278.0
     },
     "BYDDY": {
-      "yearAvg": 11.273679691991765,
+      "yearAvg": 11.25547417690014,
       "yearBaseline": "previous-year close",
       "yearFirst": 12.109999656677246,
       "yearHigh": 14.460000038146973,
-      "yearLast": 7.059999942779541,
-      "yearLastDate": "2026-12-02",
-      "yearLow": 7.03000020980835
+      "yearLast": 7.050000190734863,
+      "yearLastDate": "2026-12-03",
+      "yearLow": 6.949999809265137
     },
     "CAT": {
       "yearAvg": 779.946363308729,
@@ -184,12 +184,12 @@
       "yearLow": 617.1099853515625
     },
     "GLO": {
-      "yearAvg": 5.754458869174445,
+      "yearAvg": 5.752413788746143,
       "yearBaseline": "previous-year close",
       "yearFirst": 5.659999847412109,
       "yearHigh": 6.179999828338623,
-      "yearLast": 5.329999923706055,
-      "yearLastDate": "2026-12-02",
+      "yearLast": 5.28000020980835,
+      "yearLastDate": "2026-12-03",
       "yearLow": 5.03000020980835
     },
     "HPE": {
@@ -364,12 +364,12 @@
       "yearLow": 101.91000366210938
     },
     "SNDK": {
-      "yearAvg": 149.69314418520247,
+      "yearAvg": 149.96051254614585,
       "yearBaseline": "previous-year close",
       "yearFirst": 29.672500610351562,
       "yearHigh": 294.2987365722656,
-      "yearLast": 90.06999969482422,
-      "yearLastDate": "2026-12-02",
+      "yearLast": 94.3949966430664,
+      "yearLastDate": "2026-11-19",
       "yearLow": 30.5
     },
     "SOXQ": {
